@@ -1,0 +1,1 @@
+import{d as n,c as a,f as e,t as s,z as c,o as r}from"#entry";const _={class:"wrap intro"},i={class:"eyebrow"},l={class:"h1"},d={class:"lead"},p=n({__name:"PageIntro",props:{eyebrow:{},title:{}},setup(t){return(o,m)=>(r(),a("section",_,[e("span",i,s(t.eyebrow),1),e("h1",l,s(t.title),1),e("p",d,[c(o.$slots,"default")])]))}}),f=Object.assign(p,{__name:"PageIntro"});export{f as _};
