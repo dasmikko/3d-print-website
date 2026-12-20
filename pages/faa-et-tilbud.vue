@@ -33,10 +33,6 @@
           <strong>Afhentning</strong>
           <span class="muted">{{ ADDRESS }} – efter aftale</span>
         </div>
-        <div class="card info-card">
-          <strong>Forsendelse</strong>
-          <span class="muted">I hele Danmark fra 35 kr.</span>
-        </div>
       </div>
     </section>
   </div>

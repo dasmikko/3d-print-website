@@ -4,6 +4,9 @@
       <div class="col col-brand">
         <span class="brand">Holbæk 3D Print</span>
         <span>Lokal og personlig 3D-print i høj kvalitet.</span>
+        <div class="figure" aria-hidden="true">
+          <img src="/logo-noinfill.svg" alt="" width="62" height="100" loading="lazy">
+        </div>
       </div>
       <div class="col col-contact">
         <strong>Kontakt</strong>
@@ -57,6 +60,26 @@ const cookieBanner = useCookieBanner()
   font-weight: 700;
   font-size: 20px;
   color: #FFFFFF;
+}
+.figure {
+  margin-top: 16px;
+  width: 62px;
+  transform: rotate(12deg);
+  transition: transform .3s;
+}
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: figure-float 4s ease-in-out infinite;
+}
+.figure:hover { transform: rotate(0deg); }
+@keyframes figure-float {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .figure img { animation: none; }
 }
 strong { color: #FFFFFF; }
 a { color: var(--on-dark-2); }

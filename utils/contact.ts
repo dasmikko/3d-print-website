@@ -27,8 +27,6 @@ export const MAILTO_TILBUD = mailto('Ønske om tilbud', [
   'Farve(r):',
   '',
   'Hvornår har du brug for det:',
-  '',
-  'Afhentning eller forsendelse:',
   ''
 ].join('\n'))
 

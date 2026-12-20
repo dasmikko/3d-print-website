@@ -9,17 +9,17 @@
         <h2 class="card-title">Pris</h2>
         <div class="options">
           <div class="option">
-            <span class="option-label accent">Tegnet og printet hos mig</span>
-            <span class="option-price">Samlet pris i dit tilbud</span>
-            <p class="muted">Skal jeg både tegne og printe, får du én pris for det hele.</p>
+            <span class="option-label accent">Tegnet og printet hos mig – uden filen</span>
+            <span class="option-price">Lavere timepris</span>
+            <p class="muted">Skal du kun have det færdige print, betaler du ikke 500 kr. i timen og intet gebyr for filen. Du får én samlet pris for det hele i dit tilbud.</p>
           </div>
           <div class="option">
-            <span class="option-label">Kun 3D-filen</span>
+            <span class="option-label">Du får 3D-filen</span>
             <span class="option-price">1.000 kr. + 500 kr./time</span>
             <p class="muted">1.000 kr. for filen og 500 kr. i timen for tegnearbejdet.</p>
           </div>
         </div>
-        <p class="muted">Prisen for kun filen gælder rene tegneopgaver, hvor du ikke skal have selve 3D-printet fra mig – fx hvis du selv vil printe den eller få den printet et andet sted.</p>
+        <p class="muted"><strong>500 kr. i timen gælder kun, når du skal have selve 3D-filen</strong> – uanset om jeg også printer den. Skal du kun have det færdige print, er prisen lavere.</p>
       </div>
       <div class="card-dark risk-card">
         <h2 class="card-title">Ingen risiko</h2>

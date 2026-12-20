@@ -7,7 +7,7 @@
         <p class="hero-lead">3D-print af dine egne designs, reservedele og små opfindelser. Lavet med omhu og sans for detaljen – i min fritid.</p>
         <div class="buttons">
           <NuxtLink to="/faa-et-tilbud" class="btn btn-accent">Få et gratis tilbud</NuxtLink>
-          <NuxtLink to="/inspiration" class="btn btn-light">Se hvad jeg har lavet</NuxtLink>
+          <NuxtLink to="/inspiration" class="btn btn-light">Mangler du inspiration?</NuxtLink>
         </div>
         <p class="small">★ Glade kunder på <a :href="TRUSTPILOT_URL" target="_blank" rel="noopener">Trustpilot</a> · Kvalitet frem for alt</p>
       </div>

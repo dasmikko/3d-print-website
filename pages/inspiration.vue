@@ -15,7 +15,7 @@
       <div class="gallery">
         <div v-for="item in items" :key="item.title" class="item">
           <div class="pic ratio-1">
-            <img v-if="item.img && !failed.has(item.title)" :data-title="item.title" :src="item.img" :alt="item.alt" loading="lazy" referrerpolicy="no-referrer" @error="failed.add(item.title)">
+            <img v-if="item.img && !failed.has(item.title)" :data-title="item.title" :src="item.img" :alt="item.alt" loading="lazy" @error="failed.add(item.title)">
             <span v-else>{{ item.title }}</span>
           </div>
           <h3>{{ item.title }}</h3>
