@@ -7,7 +7,7 @@
       <div class="about-text">
         <span class="eyebrow">Om mig</span>
         <h1 class="h1">Hej, jeg hedder Mikkel</h1>
-        <p class="about-p">Til daglig arbejder jeg med IT som administrator og udvikler. I fritiden designer og printer jeg i 3D – og det er dét, Holbæk 3D Print er.</p>
+        <p class="about-p">Til daglig arbejder jeg med IT som administrator og udvikler. I fritiden designer og printer jeg i 3D.</p>
         <p class="about-p">Idéen er enkel: Du skal kunne få glæde af 3D-print uden at købe dyrt udstyr eller lære avanceret software. Jeg hjælper med at finde, tilpasse eller tegne en løsning – især når en plastikdel er gået i stykker.</p>
         <div class="example">
           <strong>Et typisk eksempel</strong>
