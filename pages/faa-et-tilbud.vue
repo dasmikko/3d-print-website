@@ -26,7 +26,7 @@
     <section class="wrap info">
       <div class="grid" style="--min: 260px">
         <div class="card info-card">
-          <strong>Ring hellere?</strong>
+          <strong>Vil du hellere ringe?</strong>
           <span class="muted"><a :href="PHONE_HREF">{{ PHONE }}</a> · {{ PHONE_HOURS }}</span>
         </div>
         <div class="card info-card">

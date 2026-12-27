@@ -133,7 +133,7 @@
           <a :href="MAILTO_TILBUD" class="btn btn-white">{{ EMAIL }}</a>
         </div>
         <div class="contact-info">
-          <div><strong>Telefon</strong><a :href="PHONE_HREF">{{ PHONE }}</a><br>Hverdage efter kl. 16 · Weekend 10–18</div>
+          <div><strong>Telefon</strong><a :href="PHONE_HREF">{{ PHONE }}</a><br>Alle dage kl. 10–17</div>
           <div><strong>Afhentning</strong>{{ ADDRESS }}<br>Efter aftale</div>
         </div>
       </div>

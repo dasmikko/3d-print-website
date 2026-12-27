@@ -3,7 +3,7 @@
 export const EMAIL = 'tilbud@holbaek3dprint.dk'
 export const PHONE = '29 93 13 65'
 export const PHONE_HREF = 'tel:+4529931365'
-export const PHONE_HOURS = 'hverdage efter 16, weekend 10–18'
+export const PHONE_HOURS = 'alle dage kl. 10–17'
 export const ADDRESS = 'Baggesens Have 30, 4300 Holbæk'
 
 export const FACEBOOK_URL = 'https://www.facebook.com/holbaek3dprint/'
