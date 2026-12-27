@@ -22,8 +22,8 @@
         <div class="grid" style="--min: 300px; gap: 24px">
           <div class="card-soft">
             <span class="small">Printer 1</span>
-            <h3 class="machine">Bambu Lab P1S</h3>
-            <span class="muted">med AMS – flere farver i ét print</span>
+            <h3 class="machine">Snapmaker U1</h3>
+            <span class="muted">med 4 printhoveder – flere farver og materialer i ét print</span>
           </div>
           <div class="card-soft">
             <span class="small">Printer 2</span>
@@ -50,7 +50,7 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'Om mig – Holbæk 3D Print',
-  description: 'Mød Mikkel bag Holbæk 3D Print: IT-mand og 3D-print-entusiast med to Bambu Lab-printere, der hjælper med reservedele og idéer.'
+  description: 'Mød Mikkel bag Holbæk 3D Print: IT-mand og 3D-print-entusiast med to 3D-printere, der hjælper med reservedele og idéer.'
 })
 </script>
 

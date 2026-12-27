@@ -115,7 +115,7 @@
       </div>
       <div class="about-text">
         <h2 class="h2">Hej, jeg hedder Mikkel</h2>
-        <p class="about-p">Til daglig arbejder jeg med IT. I fritiden designer og printer jeg i 3D på to Bambu Lab-printere. Holbæk 3D Print er til dig, der vil have glæde af 3D-print uden selv at købe udstyret. <NuxtLink to="/om-mig">Læs mere om mig →</NuxtLink></p>
+        <p class="about-p">Til daglig arbejder jeg med IT. I fritiden designer og printer jeg i 3D på en Snapmaker U1 og en Bambu Lab X1C. Holbæk 3D Print er til dig, der vil have glæde af 3D-print uden selv at købe udstyret. <NuxtLink to="/om-mig">Læs mere om mig →</NuxtLink></p>
         <figure class="review">
           <span class="stars" role="img" aria-label="5 stjerner">★★★★★</span>
           <blockquote>”Mikkel fik en halv komplet og godt ødelagt del, og alligevel lykkes det ham at genskabe en tro kopi. Prisen var meget fair.”</blockquote>
