@@ -41,7 +41,17 @@
       </div>
     </section>
 
-    <div class="spacer" />
+    <section class="wrap section-tight copy">
+      <div class="pic copy-pic">
+        <img src="/img/kopi-original.webp" width="900" height="1200" alt="En 3D-printet kopi i grå plast ved siden af den sorte originale del" loading="lazy">
+      </div>
+      <div class="copy-text">
+        <span class="copy-eyebrow">Eksempel</span>
+        <h2 class="h2">Original og kopi</h2>
+        <p class="muted">Den sorte del er originalen. Den grå er min kopi, tegnet efter mål og printet, så den passer ligesom originalen.</p>
+        <p class="muted">Har du en plastdel, der er gået i stykker, eller mangler du flere af dem? Så kan jeg lave kopier af de fleste ting, og du betaler kun, hvis jeg kan tegne den.</p>
+      </div>
+    </section>
 
     <CtaBox title="Har du en tegneopgave?" button="Skriv om din idé" :href="MAILTO_TEGNEOPGAVE">
       Send en mail med en beskrivelse og gerne et billede med en lineal ved siden af.
@@ -98,7 +108,19 @@ const steps = [
   line-height: 1.15;
 }
 
+.copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 48px;
+}
+.copy-pic { flex: 0 1 380px; aspect-ratio: 3 / 4; }
+.copy-text { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.copy-text p { line-height: 1.6; }
+.copy-eyebrow { font-size: 14px; font-weight: 600; color: var(--accent); }
+
 @media (max-width: 600px) {
+  .copy-pic { flex-basis: 100%; }
   .price-card, .risk-card { flex-basis: 100%; }
   .spacer { height: 56px; }
 }
